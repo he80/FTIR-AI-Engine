@@ -22,6 +22,13 @@ The pipeline is wrapped in a local, purely offline Streamlit web dashboard featu
 ## ⚙️ Installation & Setup
 
 1. **Clone the Repository:**
-   ```bash
+   *bash*
    git clone [https://github.com/YOUR_USERNAME/FTIR-AI-Engine.git](https://github.com/YOUR_USERNAME/FTIR-AI-Engine.git)
    cd FTIR-AI-Engine
+2. **Install the Dependencies:**
+Ensure you have Python 3.8+ installed, then run:
+   pip install -r requirements.txt
+
+3. **Launch the Engine:**
+   *bash*
+   python -m streamlit run app.py
